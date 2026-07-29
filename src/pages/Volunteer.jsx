@@ -1,0 +1,13 @@
+import Card from '../components/common/Card'
+import CommunityForm from '../components/common/CommunityForm'
+import Container from '../components/common/Container'
+import ImagePlaceholder from '../components/common/ImagePlaceholder'
+import PageIntro from '../components/common/PageIntro'
+import SectionTitle from '../components/common/SectionTitle'
+import { volunteerFields } from '../data/forms'
+
+function Volunteer() {
+  return (<><PageIntro eyebrow="Volunteer" title="Bring your time, heart, and perspective." description="Volunteers make our programs warmer, more welcoming, and more connected." /><section className="py-20 sm:py-28"><Container><div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20"><div><SectionTitle eyebrow="Why volunteer" title="A few hours can make a lasting difference." description="Meet neighbours, share your skills, and help create the kind of community we all want to live in." /><div className="mt-8 grid gap-4 sm:grid-cols-2">{['Flexible opportunities', 'Warm orientation', 'Meaningful local impact', 'A welcoming team'].map((item) => <Card className="p-5" key={item}><p className="font-semibold text-espresso">{item}</p></Card>)}</div></div><ImagePlaceholder className="aspect-[5/4] rounded-3xl" label="Volunteers working together" scheme="amber" /></div></Container></section><section className="bg-sand/35 py-20 sm:py-28"><Container><div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]"><div><SectionTitle eyebrow="Opportunities" title="Find your place in the work." /><ul className="mt-7 space-y-4 text-cocoa/70"><li><strong className="text-espresso">Program support:</strong> help welcome, organize, and connect participants.</li><li><strong className="text-espresso">Events:</strong> make community gatherings feel effortless and inclusive.</li><li><strong className="text-espresso">Skills sharing:</strong> offer a skill, perspective, or professional expertise.</li></ul><h2 className="mt-9 font-display text-3xl text-espresso">What you&apos;ll need</h2><p className="mt-3 leading-7 text-cocoa/70">A caring attitude, reliable communication, and a willingness to complete orientation. Some roles may require a screening check.</p></div><Card className="bg-cream p-6 sm:p-8"><h2 className="font-display text-3xl text-espresso">Volunteer application</h2><p className="mt-3 leading-7 text-cocoa/70">Tell us a little about how you&apos;d like to get involved.</p><div className="mt-7"><CommunityForm fields={volunteerFields} formLabel="Volunteer application" submitLabel="Send Application" /></div></Card></div></Container></section></>)
+}
+
+export default Volunteer

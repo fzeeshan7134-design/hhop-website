@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Community photograph placeholder</title>
+  <desc id="desc">A warm abstract placeholder for future Helping Hands of Peel photography.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f6e9d6"/>
+      <stop offset=".5" stop-color="#d9b28d"/>
+      <stop offset="1" stop-color="#9c573b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#background)"/>
+  <circle cx="930" cy="180" r="210" fill="#fff" fill-opacity=".22"/>
+  <circle cx="160" cy="720" r="250" fill="#3d281f" fill-opacity=".14"/>
+  <path d="M0 590C245 430 405 715 610 560s317-119 590 2v238H0Z" fill="#fff" fill-opacity=".16"/>
+</svg>

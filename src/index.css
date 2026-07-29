@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-cream: #f8f4ec;
+  --color-sand: #ebe1d2;
+  --color-caramel: #b77c5a;
+  --color-terracotta: #9c573b;
+  --color-cocoa: #3d281f;
+  --color-espresso: #241610;
+  --font-display: Georgia, 'Times New Roman', serif;
+}
+
+@import './styles/tokens.css';
+@import './styles/globals.css';
